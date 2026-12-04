@@ -11,10 +11,12 @@ Exploratory analysis in Python of a 1,000-row banking transactions dataset from 
 ## What the notebook covers
 Data cleaning, group comparisons, chi-square tests, t-tests, ANOVA, Pearson correlations, Cramér's V and an executive summary.
 
+## Data
+The dataset is included in `data/transaction_data.csv`. Source: [Kaggle](https://www.kaggle.com/datasets/ziya07/transaction-data-for-banking-operations/data), licensed CC0 (public domain).
+
 ## How to run
-1. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/ziya07/transaction-data-for-banking-operations/data) and save it as `data/transaction_data.csv`
-2. `pip install -r requirements.txt`
-3. Open the notebook in Jupyter (an internet connection is needed once, to load the world map used for the Country column)
+1. `pip install -r requirements.txt`
+2. Open `BankingData.ipynb` in Jupyter (an internet connection is needed once, to load the world map used for the Country column)
 
 ## Tools
 Python, pandas, NumPy, SciPy, seaborn, matplotlib, GeoPandas
